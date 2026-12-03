@@ -1,0 +1,1 @@
+# GreenQuanta uses Python standard library only; no pip install is required.
